@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #fff;
+  font-family: "Nunito", sans-serif;
+}
+
+main {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 60px;
+  overflow: hidden;
+}
+
+/* Marca d'água com a Fisk-logo */
+main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../image/Fisk-logo.jpeg") 65% center / 55% no-repeat;
+  opacity: 0.12;                /* aumente para deixar mais forte */
+  mix-blend-mode: multiply;     /* faz o fundo branco do JPEG sumir */
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Esquerda: capa */
+.image-inicio {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+}
+
+.image-inicio img {
+  height: 85vh;
+  width: auto;
+  display: block;
+}
+
+/* Direita: textos */
+.title-inicio {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+  padding: 0 40px;
+}
+
+.title-inicio h1 {
+  font-size: clamp(2rem, 4vw, 4rem);
+  font-weight: 800;
+  color: #000;
+}
+
+.title-inicio h2 {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-weight: 800;
+  color: #000;
+}
+
+/* Botão */
+.botao {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #d62828;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.botao:hover {
+  background: #a81e1e;
+}
+
+/* Logo no canto inferior direito */
+.title-inicio > img {
+  position: absolute;
+  right: 0;
+  bottom: -20px;
+  width: 140px;
+  height: auto;
+}

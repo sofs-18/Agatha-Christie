@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agatha Christie - Introduction</title>
+
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="stylesheet" href="./style/responsivo.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <header>
+    <section class="section-nav">
+      <div class="nav-title">
+        <h2>Agatha Christie</h2>
+      </div>
+      <img src="./image/pena.png" class="icon-pena" alt="Pena">
+      <a href="index.html" class="link-fisk">
+        <img src="./image/Fisk-logo.jpeg" class="icon-fisk" alt="Logo Fisk">
+      </a>
+      <div class="nav-button">
+        <a href="introduction.html" class="button"><b>Introduction</b></a>
+        <a href="life-story.html" class="button active"><b>Life Story</b></a>
+        <a href="curiosities.html" class="button"><b>Curiosities</b></a>
+        <a href="best-sellers.html" class="button"><b>Best Sellers</b></a>
+        <a href="my-books.html" class="button"><b>My Books</b></a>
+        <a href="characters.html" class="button"><b>Characters</b></a>
+      </div>
+    </section>
+  </header>
+  
+  <main>
+    <section class="section-life-story">
+  <h1 class="life-title">Agatha Christie Story</h1>
+
+  <div class="anos">
+    <button class="ano ativo">1890</button>
+    <button class="ano">1914</button>
+    <button class="ano">1930</button>
+    <button class="ano">1971</button>
+    <button class="ano">1976</button>
+  </div>
+
+  <div class="eventos">
+
+    <div class="evento-card ativo">
+      <h3>Childhood</h3>
+      <p>Agatha Mary Clarissa Miller was born in Torquay, England, on September 15th. Daughter of rich parents, she was homeschooled by many tutors, learned to play piano and to sing, but passed most of her time writing poems and fables.</p>
+    </div>
+
+    <div class="evento-card">
+      <h3>First marriage and WWI</h3>
+      <p>In 1912 she met her first husband, Archibald Christie, whose surname she adopted when they married in 1914. That same year, WWI began, and Agatha joined The Red Cross as a volunteer. She worked as a nurse in a temporary hospital, and in the hospital's dispensary, where she learned a lot about medicines and poisons.</p>
+    </div>
+
+    <div class="evento-card">
+      <h3>Second marrige</h3>
+      <p>In 1930 she married again, this time to Max Mallowan, and they stayed together until her death. She traveled with him to excavations in the Middle East, and these trips inspired books such as "Murder in Mesopotamia" and "Death on the Nile".</p>
+    </div>
+
+    <div class="evento-card">
+      <h3>Dame Commander</h3>
+      <p>Agatha was made a Dame Commander of the Order of the British Empire for her contributions to literature. She was one of the most successful writers of her time.</p>
+    </div>
+
+    <div class="evento-card">
+      <h3>Her Legacy</h3>
+      <p>Agatha Christie died on January 12th, 1976, at the age of 85. Leaving 66 detective novels to her fans and remaining one of the best-selling authors of all time.</p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const anos = document.querySelectorAll('.ano');
+  const cards = document.querySelectorAll('.evento-card');
+
+  anos.forEach((btn, i) => {
+    btn.addEventListener('click', () => {
+      anos.forEach(a => a.classList.remove('ativo'));
+      cards.forEach(c => c.classList.remove('ativo'));
+      btn.classList.add('ativo');
+      cards[i].classList.add('ativo');
+    });
+  });
+</script>
+  </main>
+  <footer>
+    <section class="section-bibliography">
+      <div class="bibli-title">
+        <h2>Bibliography</h2>
+      </div>
+      <div class="bibli-p">
+        <a href="https://www.ebiografia.com/agatha_christie/" target="_blank" class="link">www.ebiografia.com</a>
+        <a href="https://www.agathachristie.com/" target="_blank" class="link">www.agathachristie.com</a>
+        <a href="https://super.abril.com.br/mundo-estranho/7-coisas-que-voce-nao-sabia-sobre-agatha-christie/" target="_blank" class="link">www.super.abril.com.br</a>
+      </div>
+    </section>
+  </footer>
+</body>
+</html>
+

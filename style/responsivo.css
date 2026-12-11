@@ -1,0 +1,308 @@
+/* ========== BASE ========== */
+img{
+  max-width: 100%;
+}
+
+/* ========== TABLET (até 1100px) ========== */
+@media (max-width: 1100px){
+
+  /* Introduction */
+  .section-introduction{
+    padding: 30px;
+  }
+  .intro-text{
+    margin: 10px 20px;
+  }
+  .intro-p{
+    width: 100%;
+    max-width: 700px;
+  }
+  .img-agatha{
+    width: 300px;
+    height: 400px;
+    margin-right: 10px;
+  }
+
+  /* Curiosities */
+  .curi-p{
+    font-size: 21px;
+    padding: 35px 40px;
+  }
+
+  /* Best Sellers e My Books */
+  .section-best,
+  .section-books{
+    gap: 20px;
+    padding: 0 20px 30px;
+  }
+  .img-livro{
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    aspect-ratio: 2 / 3;
+  }
+  .best-sub,
+  .books-sub{
+    font-size: 16px;
+  }
+
+  /* Characters */
+  .section-characters{
+    padding: 40px;
+  }
+  .charac-text-1,
+  .charac-text-2{
+    width: 55%;
+  }
+  .img-hercule,
+  .img-marple{
+    width: 240px;
+    height: 240px;
+  }
+  .img-david,
+  .img-margaret{
+    width: 200px;
+    height: 200px;
+    margin-top: 60px;
+  }
+  .quote{
+    text-indent: 0;
+    text-align: right;
+  }
+}
+
+/* ========== CELULAR GRANDE (até 768px) ========== */
+@media (max-width: 768px){
+
+  /* Header */
+  .section-nav{
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 8px 10px;
+  }
+  .nav-title{
+    font-size: 22px;
+    padding-left: 0;
+  }
+  .nav-button{
+    flex-basis: 100%;
+    margin-left: 0;
+    margin-top: 6px;
+    justify-content: center;
+    gap: 6px 16px;
+  }
+  .button{
+    font-size: 15px;
+  }
+
+  /* Introduction */
+  .section-introduction{
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .intro-text{
+    margin: 0;
+  }
+  .intro-title{
+    font-size: 36px;
+  }
+  .intro-sub{
+    font-size: 36px;
+  }
+  .img-agatha{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    margin: 20px auto;
+  }
+
+  /* Life Story */
+  .section-life-story{
+    min-height: auto;
+    padding: 20px;
+  }
+  .life-title{
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  .anos{
+    margin-bottom: 25px;
+  }
+  .anos::before{
+    top: auto;
+    bottom: 7px;            /* acompanha a bolinha, independente da fonte */
+  }
+  .ano{
+    font-size: 30px;
+    padding-bottom: 24px;
+  }
+  .evento-card{
+    padding: 25px;
+  }
+  .evento-card h3{
+    font-size: 26px;
+  }
+  .evento-card p{
+    font-size: 18px;
+  }
+
+  /* Curiosities: card em cima, setas embaixo */
+  .section-curiosities{
+    flex-wrap: wrap;
+    min-height: auto;
+    gap: 20px;
+    padding: 20px;
+  }
+  .slides{
+    order: 1;
+    flex: 1 1 100%;
+  }
+  .seta{
+    order: 2;
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+  .curi-p{
+    font-size: 18px;
+    padding: 25px;
+  }
+  .icon-lupa{
+    width: 50px;
+  }
+  .curi-titulo{
+    font-size: 28px;
+  }
+
+  /* Best Sellers e My Books: 1 coluna */
+  .section-best,
+  .section-books{
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 30px;
+  }
+  .img-livro{
+    max-width: 260px;
+  }
+  .best-sub,
+  .books-sub{
+    font-size: 20px;
+    white-space: normal;     /* volta a permitir quebra de linha */
+  }
+
+  /* Characters: tudo empilhado */
+  .section-characters{
+    padding: 20px;
+  }
+  .content-1,
+  .content-2{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  .charac-text-1,
+  .charac-text-2{
+    width: 100%;
+    margin-left: 0;
+  }
+  .charac-text-2{
+    order: -1;               /* texto da Miss Marple antes das fotos */
+  }
+  .img-hercule,
+  .img-david,
+  .img-margaret,
+  .img-marple{
+    width: min(42vw, 220px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 0;
+  }
+
+  /* Footer */
+  .section-bibliography{
+    padding: 12px;
+  }
+  .bibli-p{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 0;
+  }
+  .link{
+    margin: 0 12px;
+    font-size: 14px;
+  }
+}
+
+/* ========== CELULAR PEQUENO (até 480px) ========== */
+@media (max-width: 480px){
+
+  .icon-pena{
+    width: 28px;
+  }
+  .icon-fisk{
+    height: 24px;
+  }
+  .button{
+    font-size: 13px;
+  }
+  .nav-button{
+    gap: 4px 12px;
+  }
+
+  .intro-title,
+  .intro-sub,
+  .life-title{
+    font-size: 30px;
+  }
+  .intro-p{
+    font-size: 15px;
+  }
+
+  .ano{
+    font-size: 24px;
+  }
+  .evento-card h3{
+    font-size: 22px;
+  }
+  .evento-card p{
+    font-size: 16px;
+  }
+
+  .curi-p{
+    font-size: 16px;
+    padding: 20px;
+  }
+  .curi-titulo{
+    font-size: 22px;
+  }
+  .card-topo{
+    gap: 12px;
+  }
+
+  .best-sub,
+  .books-sub{
+    font-size: 18px;
+  }
+  .best-p,
+  .books-p{
+    font-size: 15px;
+  }
+
+  .charac-p-1,
+  .charac-p-2{
+    font-size: 15px;
+  }
+  .icon-bigode,
+  .icon-chapeu{
+    width: 40px;
+  }
+
+  .link{
+    display: block;
+    margin: 4px 0;
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agatha Christie - Curiosities</title>
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="stylesheet" href="./style/responsivo.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <section class="section-nav">
+      <div class="nav-title">
+        <h2>Agatha Christie</h2>
+      </div>
+      <img src="./image/pena.png" class="icon-pena" alt="Pena">
+      <a href="index.html" class="link-fisk">
+        <img src="./image/Fisk-logo.jpeg" class="icon-fisk" alt="Logo Fisk">
+      </a>
+      <div class="nav-button">
+        <a href="introduction.html" class="button"><b>Introduction</b></a>
+        <a href="life-story.html" class="button"><b>Life Story</b></a>
+        <a href="curiosities.html" class="button active"><b>Curiosities</b></a>
+        <a href="best-sellers.html" class="button"><b>Best Sellers</b></a>
+        <a href="my-books.html" class="button"><b>My Books</b></a>
+        <a href="characters.html" class="button"><b>Characters</b></a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section-curiosities" id="curiosities">
+      <button class="seta seta-esq" id="btn-prev" aria-label="Anterior">&#10094;</button>
+
+      <div class="slides">
+
+        <div class="curi-p">
+          <div class="card-topo">
+            <img src="./image/lupa.png" class="icon-lupa" alt="Lupa">
+            <h2 class="curi-titulo">A Life Changing Challenge</h2>
+          </div>
+          <p>In 1917, working as a nurse in England, she accepted a challenge from sister Magde, which was writing a crime fiction that the reader couldn't tell who was the murder until the final chapter. That challenge gave birth to her first book <b>"The Mysterious Affair at Styles"</b>.</p>
+        </div>
+
+        <div class="curi-p">
+          <div class="card-topo">
+            <img src="./image/lupa.png" class="icon-lupa" alt="Lupa">
+            <h2 class="curi-titulo">On Stage!</h2>
+          </div>
+          <p>She didn't write only books, but also theater plays. In total she wrote 17 plays and the most famous is <b>"The Mousetrap"</b>. The play was based in the radio play <b>"Three Blind Mice"</b> of twenty minutes and was expended by Agatha, adding extra characters and a plot.</p>
+        </div>
+
+        <div class="curi-p">
+          <div class="card-topo">
+            <img src="./image/lupa.png" class="icon-lupa" alt="Lupa">
+            <h2 class="curi-titulo">Learn More</h2>
+          </div>
+          <p>If you want to know more about Agatha Christie there is a website called <a href="https://www.agathachristie.com/about-christie" target="_blank" class="agatha-com">agathachristie.com</a>, it has everything about her from her most known books and works to her childhood story.</p>
+        </div>
+
+        <div class="curi-p">
+          <div class="card-topo">
+            <img src="./image/lupa.png" class="icon-lupa" alt="Lupa">
+            <h2 class="curi-titulo">Where is Agatha Christie?</h2>
+          </div>
+          <p>In December 1926, after her mother's death and her husband's request for a divorce, Agatha disappeared for eleven days. She was found in a hotel in Harrogate, registered under another name, and she never explained what happened.</p>
+        </div>
+
+      </div>
+
+      <button class="seta seta-dir" id="btn-next" aria-label="Próximo">&#10095;</button>
+
+    </section>
+
+    <script>
+      const slides = document.querySelectorAll('.curi-p');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      let atual = 0;
+
+      function mostrar() {
+        slides.forEach((slide, i) => {
+          slide.classList.toggle('ativo', i === atual);
+        });
+        btnPrev.disabled = atual === 0;
+        btnNext.disabled = atual === slides.length - 1;
+      }
+
+      btnPrev.addEventListener('click', () => {
+        if (atual > 0) {
+          atual--;
+          mostrar();
+        }
+      });
+
+      btnNext.addEventListener('click', () => {
+        if (atual < slides.length - 1) {
+          atual++;
+          mostrar();
+        }
+      });
+
+      mostrar();
+    </script>
+  </main>
+
+
+  <footer>
+    <section class="section-bibliography">
+      <div class="bibli-title">
+        <h2>Bibliography</h2>
+      </div>
+      <div class="bibli-p">
+        <a href="https://www.ebiografia.com/agatha_christie/" target="_blank" class="link">www.ebiografia.com</a>
+        <a href="https://www.agathachristie.com/" target="_blank" class="link">www.agathachristie.com</a>
+        <a href="https://super.abril.com.br/mundo-estranho/7-coisas-que-voce-nao-sabia-sobre-agatha-christie/" target="_blank" class="link">www.super.abril.com.br</a>
+      </div>
+    </section>
+  </footer>
+</body>
+</html>
