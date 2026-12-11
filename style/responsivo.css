@@ -1,17 +1,8 @@
-/* ========== BASE ========== */
-img{
-  max-width: 100%;
-}
-
 /* ========== TABLET (até 1100px) ========== */
 @media (max-width: 1100px){
 
-  /* Introduction */
   .section-introduction{
     padding: 30px;
-  }
-  .intro-text{
-    margin: 10px 20px;
   }
   .intro-p{
     width: 100%;
@@ -23,13 +14,6 @@ img{
     margin-right: 10px;
   }
 
-  /* Curiosities */
-  .curi-p{
-    font-size: 21px;
-    padding: 35px 40px;
-  }
-
-  /* Best Sellers e My Books */
   .section-best,
   .section-books{
     gap: 20px;
@@ -41,12 +25,7 @@ img{
     height: auto;
     aspect-ratio: 2 / 3;
   }
-  .best-sub,
-  .books-sub{
-    font-size: 16px;
-  }
 
-  /* Characters */
   .section-characters{
     padding: 40px;
   }
@@ -63,18 +42,26 @@ img{
   .img-margaret{
     width: 200px;
     height: 200px;
-    margin-top: 60px;
-  }
-  .quote{
-    text-indent: 0;
-    text-align: right;
   }
 }
 
-/* ========== CELULAR GRANDE (até 768px) ========== */
+/* ========== CELULAR (até 768px) ========== */
 @media (max-width: 768px){
 
-  /* Header */
+  /* ----- Imagens removidas ----- */
+  .image-inicio,          /* capa In Focus (index) */
+  .img-agatha,
+  .img-hercule,
+  .img-david,
+  .img-margaret,
+  .img-marple,
+  .icon-lupa,
+  .icon-bigode,
+  .icon-chapeu{
+    display: none;
+  }
+
+  /* ----- Header ----- */
   .section-nav{
     flex-wrap: wrap;
     justify-content: center;
@@ -83,6 +70,12 @@ img{
   .nav-title{
     font-size: 22px;
     padding-left: 0;
+  }
+  .icon-pena{
+    width: 28px;
+  }
+  .icon-fisk{
+    height: 24px;
   }
   .nav-button{
     flex-basis: 100%;
@@ -95,112 +88,129 @@ img{
     font-size: 15px;
   }
 
-  /* Introduction */
-  .section-introduction{
+  /* ----- Index (capa) ----- */
+  main{
     flex-direction: column;
-    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+  }
+  main::before{
+    background-size: 90%;
+    background-position: center;
+  }
+  .title-inicio{
+    padding: 0;
+    gap: 20px;
+  }
+  .title-inicio > img{
+    position: static;
+    width: 100px;
+  }
+
+  /* ----- Introduction ----- */
+  .section-introduction{
     padding: 20px;
   }
   .intro-text{
     margin: 0;
   }
-  .intro-title{
-    font-size: 36px;
-  }
+  .intro-title,
   .intro-sub{
-    font-size: 36px;
+    font-size: 34px;
   }
-  .img-agatha{
+  .intro-p{
     width: 100%;
-    max-width: 300px;
-    height: auto;
-    aspect-ratio: 4 / 5;
-    margin: 20px auto;
+    font-size: 16px;
   }
 
-  /* Life Story */
+  /* ----- Life Story: todos os blocos um embaixo do outro ----- */
   .section-life-story{
     min-height: auto;
     padding: 20px;
+    justify-content: flex-start;
   }
   .life-title{
-    font-size: 36px;
+    font-size: 34px;
     margin-bottom: 20px;
   }
   .anos{
-    margin-bottom: 25px;
+    display: none;           /* sem botões de ano */
   }
-  .anos::before{
-    top: auto;
-    bottom: 7px;            /* acompanha a bolinha, independente da fonte */
-  }
-  .ano{
-    font-size: 30px;
-    padding-bottom: 24px;
+  .eventos{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
   }
   .evento-card{
-    padding: 25px;
+    display: block;          /* mostra todos */
+    padding: 22px;
+    animation: none;
   }
   .evento-card h3{
-    font-size: 26px;
+    font-size: 24px;
   }
   .evento-card p{
-    font-size: 18px;
+    font-size: 16px;
   }
 
-  /* Curiosities: card em cima, setas embaixo */
+  /* ----- Curiosities: todos os cards um embaixo do outro ----- */
   .section-curiosities{
-    flex-wrap: wrap;
     min-height: auto;
-    gap: 20px;
     padding: 20px;
   }
-  .slides{
-    order: 1;
-    flex: 1 1 100%;
-  }
   .seta{
-    order: 2;
-    width: 50px;
-    height: 50px;
-    font-size: 22px;
+    display: none;           /* sem setas */
+  }
+  .slides{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
   }
   .curi-p{
-    font-size: 18px;
-    padding: 25px;
-  }
-  .icon-lupa{
-    width: 50px;
+    display: block;          /* mostra todos */
+    padding: 22px;
+    font-size: 16px;
+    animation: none;
   }
   .curi-titulo{
-    font-size: 28px;
+    font-size: 26px;
+  }
+  .card-topo{
+    margin-bottom: 12px;
   }
 
-  /* Best Sellers e My Books: 1 coluna */
+  /* ----- Best Sellers e My Books: um livro embaixo do outro ----- */
   .section-best,
   .section-books{
     grid-template-columns: 1fr;
     gap: 40px;
     margin-top: 30px;
+    padding: 0 20px 30px;
   }
   .img-livro{
-    max-width: 260px;
+    width: 70%;
+    max-width: 240px;
+    height: auto;
+    aspect-ratio: 2 / 3;
   }
   .best-sub,
   .books-sub{
     font-size: 20px;
-    white-space: normal;     /* volta a permitir quebra de linha */
+    white-space: normal;     /* permite quebrar o título */
+  }
+  .best-p,
+  .books-p{
+    font-size: 16px;
   }
 
-  /* Characters: tudo empilhado */
+  /* ----- Characters: só texto ----- */
   .section-characters{
     padding: 20px;
+    margin-top: 20px;
   }
   .content-1,
   .content-2{
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+    flex-direction: column;
     margin-bottom: 30px;
   }
   .charac-text-1,
@@ -208,101 +218,24 @@ img{
     width: 100%;
     margin-left: 0;
   }
-  .charac-text-2{
-    order: -1;               /* texto da Miss Marple antes das fotos */
-  }
-  .img-hercule,
-  .img-david,
-  .img-margaret,
-  .img-marple{
-    width: min(42vw, 220px);
-    height: auto;
-    aspect-ratio: 1 / 1;
-    margin: 0;
-  }
-
-  /* Footer */
-  .section-bibliography{
-    padding: 12px;
-  }
-  .bibli-p{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 4px 0;
-  }
-  .link{
-    margin: 0 12px;
-    font-size: 14px;
-  }
-}
-
-/* ========== CELULAR PEQUENO (até 480px) ========== */
-@media (max-width: 480px){
-
-  .icon-pena{
-    width: 28px;
-  }
-  .icon-fisk{
-    height: 24px;
-  }
-  .button{
-    font-size: 13px;
-  }
-  .nav-button{
-    gap: 4px 12px;
-  }
-
-  .intro-title,
-  .intro-sub,
-  .life-title{
-    font-size: 30px;
-  }
-  .intro-p{
-    font-size: 15px;
-  }
-
-  .ano{
-    font-size: 24px;
-  }
-  .evento-card h3{
-    font-size: 22px;
-  }
-  .evento-card p{
-    font-size: 16px;
-  }
-
-  .curi-p{
-    font-size: 16px;
-    padding: 20px;
-  }
-  .curi-titulo{
-    font-size: 22px;
-  }
-  .card-topo{
-    gap: 12px;
-  }
-
-  .best-sub,
-  .books-sub{
-    font-size: 18px;
-  }
-  .best-p,
-  .books-p{
-    font-size: 15px;
-  }
-
   .charac-p-1,
   .charac-p-2{
-    font-size: 15px;
+    font-size: 16px;
   }
-  .icon-bigode,
-  .icon-chapeu{
-    width: 40px;
+  .quote{
+    text-indent: 0;
+    text-align: right;
   }
 
+  /* ----- Footer ----- */
+  .bibli-p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
   .link{
-    display: block;
-    margin: 4px 0;
+    margin: 0;
+    font-size: 15px;
   }
 }
